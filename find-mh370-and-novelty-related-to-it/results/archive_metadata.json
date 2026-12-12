@@ -1,0 +1,81 @@
+{
+  "source_url": "https://files.ausseabed.gov.au/survey/MH370-Phase2-SOnarImagery-Backscatter-5m-2018.zip",
+  "etag": "\"1cca5764c5f86917f88596b2097eddf5-1096\"",
+  "source_size": 5741836074,
+  "bytes_transferred": 20805418,
+  "range_requests": 20,
+  "metadata": [
+    {
+      "sensor": "deeptow",
+      "outer_member": "Deep Tow Side Scan Sonar 2014-2016 5m.zip",
+      "inner_member": "Deep_Tow_Side_Scan_Sonar_2014-2016_5m_Unknown_cog.tif",
+      "width": 195122,
+      "height": 156384,
+      "tile_width": 512,
+      "tile_height": 512,
+      "dtype": "uint8",
+      "compression": "ADOBE_DEFLATE",
+      "origin_lon": 85.09011792510125,
+      "origin_lat": -32.81132163735761,
+      "scale_lon": 5.559490516719995e-05,
+      "scale_lat": 4.652483613880429e-05,
+      "inner_compression": 8,
+      "full_tiff_bytes": 4234643341
+    },
+    {
+      "sensor": "gophoenix",
+      "outer_member": "GoPhoenix Synthetic Aperture Sonar 2014-2015 5m.zip",
+      "inner_member": "GoPhoenix_Synthetic_Aperture_Sonar_2014-2015_5m_Unknown_cog.tif",
+      "width": 57922,
+      "height": 57020,
+      "tile_width": 512,
+      "tile_height": 512,
+      "dtype": "uint16",
+      "compression": "ADOBE_DEFLATE",
+      "origin_lon": 92.71456678775,
+      "origin_lat": -32.7121031219,
+      "scale_lon": 5.414364467387154e-05,
+      "scale_lat": 4.5080399999999976e-05,
+      "inner_compression": 8,
+      "full_tiff_bytes": 676278423
+    }
+  ],
+  "outline_tile_checks": [
+    {
+      "rank": 7,
+      "sensor": "deeptow",
+      "outline_bounds": [
+        87.81932,
+        -37.94639999999999,
+        87.83372,
+        -37.93375999999999
+      ],
+      "bbox_edges_distance_to_nearest_current_tiff_tile_edge_pixels": [
+        61.133369492032216,
+        197.88317090294004,
+        21.158601824441575,
+        219.1585498515633
+      ],
+      "all_bbox_edges_within3pixels_of_tile_grid": false,
+      "caveat": "Uses the R4 combined common-grid outline simplified by 5 m. It is not aligned to the nearest-sensor current TIFF tile grid. Overlapping sensors can trim a combined blank, so this does not exclude missing tiles, missing source lines, or upstream processing/export effects."
+    },
+    {
+      "rank": 6,
+      "sensor": "gophoenix",
+      "outline_bounds": [
+        94.44148,
+        -33.88483999999998,
+        94.46172,
+        -33.86795999999999
+      ],
+      "bbox_edges_distance_to_nearest_current_tiff_tile_edge_pixels": [
+        151.03075849204834,
+        12.851178633962263,
+        39.89845032408266,
+        97.65944179769576
+      ],
+      "all_bbox_edges_within3pixels_of_tile_grid": false,
+      "caveat": "Uses the R4 combined common-grid outline simplified by 5 m. It is not aligned to the nearest-sensor current TIFF tile grid. Overlapping sensors can trim a combined blank, so this does not exclude missing tiles, missing source lines, or upstream processing/export effects."
+    }
+  ]
+}

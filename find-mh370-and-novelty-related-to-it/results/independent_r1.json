@@ -1,0 +1,18 @@
+{
+  "total_km2": 822.3596406622438,
+  "mapped_km2": 13.980114728543263,
+  "enclosed_km2": 7.2058013986801335,
+  "exterior_km2": 801.1737245350198,
+  "oi2018_tracing_km2": 471.86522705765526,
+  "majority_enclosed_ids": [
+    14,
+    33,
+    40
+  ],
+  "all_enclosed_missing_holes_km2": 17.365295326806052,
+  "sha256": {
+    "atsb-2014-2017-all-coverage.geojson": "a5ce1816bbc5f10e31773051f8051d6acdbc88bf1607b4b8c6a242a9851d2ba4",
+    "atsb-2014-2017-gaps.geojson": "53beb41c14cf4cc2fdf86cac36d7b9ad13dff2132762cf3e550b4fd634096523",
+    "oi-2018-coverage-traced.geojson": "eb805d03842d191cedacda4b5f203dde6600db42f5e3ba44ca105bd1a48148ed"
+  }
+}

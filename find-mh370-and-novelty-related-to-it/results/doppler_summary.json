@@ -1,0 +1,49 @@
+{
+  "grid_cases": 1512,
+  "max_cartesian_spherical_difference_hz": 1.7053025658242404e-13,
+  "at_829kmh_25deg": {
+    "correct_hz": -334.9458307687682,
+    "eq2_aligned_hz": -334.9458307687683,
+    "eq2_cross_track_hz": -2.0509516976936157e-14,
+    "eq2_opposite_hz": 334.9458307687683
+  },
+  "hz_per_100_fpm": 1.7483887340032787,
+  "classical_nonlinearity_max_hz": 0.0016489348470258847,
+  "descent_rate_marginal_scenarios": [
+    {
+      "case": "warm_29",
+      "min_fpm": 2859.7759198273484,
+      "max_fpm": 6634.680133999448
+    },
+    {
+      "case": "warm_37",
+      "min_fpm": 13383.751304791991,
+      "max_fpm": 17158.655518964093
+    },
+    {
+      "case": "cold_29",
+      "min_fpm": 3832.099732568647,
+      "max_fpm": 14413.270635929837
+    },
+    {
+      "case": "cold_37",
+      "min_fpm": 14356.07511753329,
+      "max_fpm": 24594.0729105152
+    }
+  ],
+  "second_burst_262hz_descent_mps": 76.12494716506816,
+  "second_burst_262hz_descent_angle_829kmh_deg": 19.303908922756833,
+  "kinematic_counterexample": {
+    "assumptions": "Kinematic examples only; not validated aircraft trajectories",
+    "initial_altitude_m": 6000.0,
+    "initial_descent_mps": 80.0,
+    "horizontal_speed_mps": 230.0,
+    "continued_descent_time_s": 75.0,
+    "continued_descent_range_km": 17.25,
+    "recovery_upward_acceleration_mps2": 2.0,
+    "recovery_time_s": 37.5,
+    "recovery_altitude_loss_m": 1593.75,
+    "recovered_continuation_range_km": 211.3125
+  },
+  "conclusion": "The Eq 2 cross-track failure is geometric. Correct velocity coordinates agree. Neither control status nor crash position follows from two bursts alone."
+}

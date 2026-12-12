@@ -1,0 +1,30 @@
+{
+  "sites": [
+    {
+      "site": "R4_hole6",
+      "lat": -33.8739,
+      "lon": 94.4541,
+      "min_abs_distance_nm": 0.5483675303403699,
+      "max_abs_distance_nm": 15.158282585481874,
+      "min_signed_distance_nm": -0.5483675303403699,
+      "max_signed_distance_nm": 15.158282585481874,
+      "nominal_40k_distance_nm": 4.636226925397101,
+      "within20nm_all_scenarios": true
+    },
+    {
+      "site": "R4_hole7",
+      "lat": -37.94154,
+      "lon": 87.8279,
+      "min_abs_distance_nm": 7.2453130831396635,
+      "max_abs_distance_nm": 22.947080272894596,
+      "min_signed_distance_nm": -22.947080272894596,
+      "max_signed_distance_nm": -7.2453130831396635,
+      "nominal_40k_distance_nm": -17.763544192997003,
+      "within20nm_all_scenarios": false
+    }
+  ],
+  "scenarios": "0,10k,20k,30k,40k ft crossed with timing -50,-30,0,+30,+50 us; stress controls additionally +/-60 us",
+  "sign": "positive is farther from satellite than the scenario arc",
+  "max_projected_vs_geodesic_distance_difference_m": 18.434077787504066,
+  "limits": "The 20 NM cutoff and timing offsets are screening scenarios, not confidence limits, flight bounds, evidence of missing search, or impact probabilities."
+}
